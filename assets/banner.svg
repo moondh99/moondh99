@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-label="문대한 · AI 서비스 기획 · PM">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="60%" stop-color="#1E1B4B"/>
+      <stop offset="100%" stop-color="#312E81"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#22D3EE"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#FFFFFF" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="280" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="280" rx="18" fill="url(#grid)"/>
+
+  <!-- document stack motif: "판단의 근거를 서류로" -->
+  <g transform="translate(905 20)" opacity="0.9">
+    <rect x="36" y="0" width="170" height="210" rx="10" fill="#FFFFFF" fill-opacity="0.06" stroke="#818CF8" stroke-opacity="0.35"/>
+    <rect x="18" y="14" width="170" height="210" rx="10" fill="#FFFFFF" fill-opacity="0.08" stroke="#818CF8" stroke-opacity="0.5"/>
+    <rect x="0" y="28" width="170" height="210" rx="10" fill="#1E1B4B" stroke="url(#accent)" stroke-width="2"/>
+    <rect x="22" y="56" width="90" height="10" rx="5" fill="url(#accent)"/>
+    <rect x="22" y="84" width="126" height="7" rx="3.5" fill="#FFFFFF" fill-opacity="0.35"/>
+    <rect x="22" y="102" width="110" height="7" rx="3.5" fill="#FFFFFF" fill-opacity="0.35"/>
+    <rect x="22" y="120" width="120" height="7" rx="3.5" fill="#FFFFFF" fill-opacity="0.35"/>
+    <rect x="22" y="148" width="60" height="7" rx="3.5" fill="#FFFFFF" fill-opacity="0.2"/>
+    <circle cx="136" cy="200" r="18" fill="none" stroke="#22D3EE" stroke-width="3"/>
+    <path d="M127 200l6 6 12-13" fill="none" stroke="#22D3EE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <g font-family="'Pretendard','Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif">
+    <text x="72" y="92" fill="#A5B4FC" font-size="20" font-weight="600" letter-spacing="3">AI SERVICE PLANNER · PM</text>
+    <text x="72" y="160" fill="#FFFFFF" font-size="58" font-weight="800">문대한 <tspan fill="#C7D2FE" font-size="34" font-weight="500">Moon Dae-han</tspan></text>
+    <rect x="72" y="182" width="96" height="5" rx="2.5" fill="url(#accent)"/>
+    <text x="72" y="228" fill="#E0E7FF" font-size="24" font-weight="500">판단의 근거를 서류로 남기는 기획자</text>
+  </g>
+</svg>
